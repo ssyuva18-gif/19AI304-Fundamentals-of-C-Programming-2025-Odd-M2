@@ -55,8 +55,46 @@
   Else, print Grade F.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using 3.0f for floating-point division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("Average Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else statements
+    if (average >= 90.0f) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/3cd6c84a-c1de-42d1-afcc-aabdcccb26a1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -87,8 +125,46 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using 3.0f for floating-point division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("Average Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else statements
+    if (average >= 90.0f) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/01ba4b1d-3c87-4b59-8821-1c8854a171df" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -130,8 +206,46 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using 3.0f for floating-point division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("Average Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else statements
+    if (average >= 90.0f) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a557bd2c-5ab1-48a6-85d6-f4ad60aaeb5a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -178,8 +292,46 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using 3.0f for floating-point division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("Average Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else statements
+    if (average >= 90.0f) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/3c1ae048-8200-4210-9f08-1acc0363797c" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
